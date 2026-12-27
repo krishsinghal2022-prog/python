@@ -1,0 +1,5 @@
+print("Welcome to thhe world of programming!")
+print(4)
+print("a normal sentence \n")
+print("hello",5)
+print("the final line",end="*")
